@@ -1,0 +1,11 @@
+# Live mode dependencies. The demo snapshot runs on the standard library
+# alone, so the window works before this file is installed.
+#
+#   python -m pip install -r requirements.txt
+#   python src/backend/main.py --live
+#
+# ccxt carries the public ticker adapters for every venue in the registry.
+# requests is the transport used for the two lightweight public endpoints and
+# for the optional health probe.
+ccxt>=4.4,<5
+requests>=2.32,<3

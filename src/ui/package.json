@@ -1,0 +1,28 @@
+{
+  "name": "cross-exchange-arb-terminal",
+  "private": true,
+  "version": "2.1.0",
+  "description": "Read-only desktop scanner for cross-exchange USDT and USDC spreads, net of taker fees and a slippage reserve.",
+  "author": "ArbTerminal Contributors",
+  "license": "MIT",
+  "main": "electron/main.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "start": "electron .",
+    "backend": "python ../backend/main.py"
+  },
+  "dependencies": {
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@vitejs/plugin-react": "^4.3.4",
+    "electron": "^33.2.1",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.5"
+  }
+}
